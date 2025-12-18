@@ -74,7 +74,5 @@ This project intentionally explores those challenges in a minimal setup.
 - Async execution (`asyncio`)
 - Environment-based configuration
 
----
 
-## Project Structure
 
